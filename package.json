@@ -1,0 +1,35 @@
+{
+  "name": "trener-szachowy",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.ts",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:przegladarka": "node testy/przegladarka.ts"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "glicko2": "^1.2.4",
+    "mqtt": "^5.18.1",
+    "onnxruntime-web": "^1.31.1",
+    "react": "^19.3.1",
+    "react-chessboard": "^5.12.4",
+    "react-dom": "^19.3.1",
+    "stockfish": "^19.0.2",
+    "ts-fsrs": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

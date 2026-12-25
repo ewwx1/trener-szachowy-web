@@ -1,0 +1,9 @@
+node_modules
+dist
+public/maia3
+public/stockfish
+public/ort
+public/debiuty.json
+public/linie.json
+testy/wyniki
+public/zadania

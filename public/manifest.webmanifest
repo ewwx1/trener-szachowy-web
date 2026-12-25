@@ -1,0 +1,23 @@
+{
+  "name": "Trener szachowy",
+  "short_name": "Szachy",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2b2a27",
+  "theme_color": "#2b2a27",
+  "icons": [
+    {
+      "src": "ikona-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "ikona-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
